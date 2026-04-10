@@ -1,0 +1,132 @@
+/* Dashboard Styles */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 40px 0 32px;
+}
+
+.dashboard-header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: #97b7a8;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: #0a1812;
+  border-radius: 28px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #1c4e3a;
+}
+
+.stat-icon {
+  width: 60px;
+  height: 60px;
+  background: #0d2b1f;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #3bc98a;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 800;
+  color: white;
+}
+
+.stat-label {
+  font-size: 16px;
+  color: #97b7a8;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 32px;
+  margin-bottom: 60px;
+}
+
+.dashboard-card {
+  background: #0a1812;
+  border-radius: 32px;
+  padding: 28px;
+  border: 1px solid #1c4e3a;
+}
+
+.dashboard-card h3 {
+  font-size: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.performance-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.performance-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.performance-item span:first-child {
+  width: 130px;
+}
+
+.performance-item .progress {
+  flex: 1;
+  height: 8px;
+  background: #1c4e3a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.performance-item .progress div {
+  height: 100%;
+  border-radius: 10px;
+}
+
+.activity-list {
+  list-style: none;
+}
+
+.activity-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #1c4e3a;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #b9d6ca;
+}
+
+.activity-list li i {
+  color: #3bc98a;
+  width: 24px;
+}

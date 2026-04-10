@@ -1,0 +1,78 @@
+<?php
+// Start session
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
+// Error reporting for development (disable in production)
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
+// Database configuration
+class Database {
+    private $host = "localhost";
+    private $db_name = "market_expand_db";
+    private $username = "root";
+    private $password = "";
+    public $conn;
+
+    public function getConnection() {
+        $this->conn = null;
+        try {
+            $this->conn = new PDO("mysql:host=" . $this->host . ";dbname=" . $this->db_name, 
+                                  $this->username, $this->password);
+            $this->conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+            $this->conn->exec("set names utf8");
+        } catch(PDOException $exception) {
+            die("Connection error: " . $exception->getMessage());
+        }
+        return $this->conn;
+    }
+}
+
+// Helper functions
+function isLoggedIn() {
+    return isset($_SESSION['user_id']) && isset($_SESSION['user_email']);
+}
+
+function redirectIfNotLoggedIn($redirectTo = 'login.php') {
+    if (!isLoggedIn()) {
+        header("Location: $redirectTo");
+        exit();
+    }
+}
+
+function redirectIfLoggedIn($redirectTo = 'dashboard.php') {
+    if (isLoggedIn()) {
+        header("Location: $redirectTo");
+        exit();
+    }
+}
+
+function sanitizeInput($data) {
+    $data = trim($data);
+    $data = stripslashes($data);
+    $data = htmlspecialchars($data);
+    return $data;
+}
+
+function getCurrentUser($conn) {
+    if (!isLoggedIn()) return null;
+    
+    $stmt = $conn->prepare("SELECT * FROM users WHERE id = ?");
+    $stmt->execute([$_SESSION['user_id']]);
+    return $stmt->fetch(PDO::FETCH_ASSOC);
+}
+
+function getDashboardStats($conn) {
+    $stmt = $conn->prepare("CALL GetDashboardStats()");
+    $stmt->execute();
+    return $stmt->fetch(PDO::FETCH_ASSOC);
+}
+
+function getPartnerPerformance($conn) {
+    $stmt = $conn->prepare("CALL GetPartnerPerformance()");
+    $stmt->execute();
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
+}
+?>

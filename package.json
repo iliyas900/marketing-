@@ -1,0 +1,13 @@
+{
+  "name": "market-expansion-app",
+  "version": "1.0.0",
+  "description": "Market expansion platform with blue, orange and black theme",
+  "main": "public/index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server --port=3000"
+  },
+  "keywords": ["market-expansion", "partnerships", "analytics"],
+  "author": "",
+  "license": "MIT"
+}

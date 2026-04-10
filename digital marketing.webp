@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics - MarketExpand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/analytics.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-flex">
+      <div class="logo-area">
+        <div class="logo-icon"><i class="fas fa-chart-line"></i></div>
+        <span class="logo-text">MarketExpand</span>
+      </div>
+      <div class="nav-links">
+        <a href="dashboard.php">Dashboard</a>
+        <a href="partnerships.php">Partnerships</a>
+        <a href="analytics.php" style="color: #44e69c;">Analytics</a>
+        <a href="integrations.php">Integrations</a>
+        <a href="messages.php">Messages</a>
+        <a href="login.php" class="nav-signin">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Market Analytics</h1>
+      <select class="date-selector">
+        <option>Last 30 days</option>
+        <option>Last 90 days</option>
+    A    <option>Last 12 months</option>
+      </Aselect>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card"><div class="kpi-value">$2.4M</div><div>Total Revenue</div><span>+28% vs last period</span></div>
+      <div class="kpi-card"><div class="kpi-value">156</div><div>Active Partners</div><span>+12 new</span></div>
+      <div class="kpi-card"><div class="kpi-value">48</div><div>Markets</div><span>+3 this quarter</span></div>
+      <div class="kpi-card"><div class="kpi-value">89%</div><div>Partner Satisfaction</div><span>+5% increase</span></div>
+    </div>
+
+    <div class="chart-container">
+      <h3><i class="fas fa-chart-line"></i> Revenue by Region</h3>
+      <div class="bar-chart">
+        <div><span>North America</span><div class="bar"><div style="width: 85%; background: #3bc98a;"></div></div><span>$850K</span></div>
+        <div><span>Europe</span><div class="bar"><div style="width: 72%; background: #3bc98a;"></div></div><span>$620K</span></div>
+        <div><span>Asia Pacific</span><div class="bar"><div style="width: 58%; background: #3bc98a;"></div></div><span>$480K</span></div>
+        <div><span>Latin America</span><div class="bar"><div style="width: 42%; background: #3bc98a;"></div></div><span>$350K</span></div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container"><div class="footer-copyright"><i class="far fa-copyright"></i> 2026 MarketExpand</div></div>
+  </footer>
+
+  <script src="../js/analytics.js"></script>
+</body>
+</html>

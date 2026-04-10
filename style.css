@@ -1,0 +1,187 @@
+/* Home Page Specific Styles */
+
+/* Hero Section */
+.hero {
+  padding: 80px 0 70px;
+}
+
+.hero-badge {
+  background: #0e3728;
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #7ef0b5;
+  margin-bottom: 24px;
+}
+
+.hero-desc {
+  font-size: 20px;
+  color: #bacbc2;
+  margin-bottom: 32px;
+  max-width: 550px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Stats Section */
+.stats-container {
+  background: linear-gradient(135deg, #05150e, #000000);
+  border-radius: 48px;
+  padding: 40px;
+  border: 1px solid #2e865f;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+}
+
+.stat-item {
+  background: #0b1f17;
+  border-radius: 28px;
+  padding: 24px;
+  min-width: 150px;
+  text-align: center;
+  flex: 1;
+}
+
+.stat-number {
+  font-size: 42px;
+  font-weight: 800;
+  color: #6aedb0;
+}
+
+.stat-label {
+  font-size: 18px;
+  color: #97b7a8;
+  margin-top: 8px;
+}
+
+/* Channels Grid */
+.channels-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.channel-card {
+  background: rgba(0, 20, 12, 0.7);
+  border-radius: 28px;
+  padding: 24px;
+  flex: 1 1 220px;
+  text-align: center;
+  border: 1px solid #1e6045;
+}
+
+.channel-icon {
+  font-size: 40px;
+  background: #0d2b1f;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  margin: 0 auto 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 60px;
+  color: #4fe09a;
+}
+
+/* Partners Row */
+.partners-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.partner-card {
+  background: #10261d;
+  border-radius: 40px;
+  padding: 20px 32px;
+  font-weight: 600;
+  font-size: 22px;
+  color: #a1e6c5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Integrations */
+.integrations-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.integration-badge {
+  background: #0c241b;
+  border-radius: 100px;
+  padding: 14px 26px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-weight: 500;
+  border: 1px solid #2b7754;
+}
+
+/* CTA Section */
+.cta-section {
+  background: radial-gradient(circle at 20% 30%, #0d3425, #010705);
+  border-radius: 64px;
+  margin: 40px 0;
+  padding: 64px 48px;
+  text-align: center;
+}
+
+/* Messages Preview */
+.messages-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  align-items: center;
+}
+
+.messages-content {
+  flex: 1.2;
+}
+
+.messages-list {
+  list-style: none;
+  margin-bottom: 28px;
+}
+
+.messages-list li {
+  margin-bottom: 18px;
+}
+
+.messages-list i {
+  color: #2acd83;
+  width: 32px;
+  margin-right: 12px;
+}
+
+.message-card {
+  flex: 1;
+  background: #0d2a1d;
+  border-radius: 44px;
+  padding: 28px;
+  text-align: center;
+}
+
+.message-icon {
+  font-size: 80px;
+  color: #48e0a0;
+}
+
+.message-bubble {
+  background: #082618;
+  border-radius: 32px;
+  padding: 16px;
+  margin-top: 20px;
+}
